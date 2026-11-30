@@ -100,7 +100,7 @@ function updateLangUI() {
     btn.classList.toggle('on', yiddishOn);
     btn.setAttribute('aria-pressed', yiddishOn ? 'true' : 'false');
     document.getElementById('search-input')
-        .classList.toggle('yid-on', yiddishOn));
+        .classList.toggle('yid-on', yiddishOn);
 }
 
 function setYiddish(on) {
@@ -158,7 +158,7 @@ function langKeydown(e) {
 }
 
 document.getElementById('search-input')
-    .addEventListener('keydown', langKeydown));
+    .addEventListener('keydown', langKeydown);
 
 const yidBtn = document.getElementById('lang-toggle');
 yidBtn.addEventListener('mousedown', e => e.preventDefault()); // keep focus in the box
